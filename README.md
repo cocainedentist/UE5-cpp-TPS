@@ -52,6 +52,7 @@
 - `AZombie`: 체력과 데미지 처리, 상태(`Normal`, `Chase`, `Battle`, `Death`)
 - `UZombieAnimInstance`: 속도와 상태를 애니메이션에 전달
 - AI Controller에 AI Perception을 붙이고, Behavior Tree로 플레이어를 찾아 이동
+- 플레이어에게 다가가면 공격해서 데미지를 줌
  
 ## 코드 구조
  
